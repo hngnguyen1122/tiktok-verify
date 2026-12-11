@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Auto TikTok Video</title></head>
+<body>
+  <h1>Auto TikTok Video</h1>
+  <p id="out">Sẵn sàng xác thực TikTok OAuth.</p>
+  <script>
+    const code = new URLSearchParams(location.search).get('code');
+    if (code) document.getElementById('out').innerHTML = '<b>Ma OAuth code cua ban:</b><br><code>' + code + '</code>';
+  </script>
+</body>
+</html>
